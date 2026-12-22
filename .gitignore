@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.tmp
+*.har
+*.trace
+*.zip
+*.pem
+*.key
+.auth/
+browser-profile/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+# Primary-source review | 2026-12-22
+
+Paraphrased evidence and its limits. These references were consulted directly, not through a model-generated bibliography.
+
+- [npm scripts](https://docs.npmjs.com/cli/v11/using-npm/scripts/): lifecycle hooks wrap matching scripts. Check both package declarations and runner flags; an isolated command is not the entire publish lifecycle.
+- [GitHub Actions workflow syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) and [triggers](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow): distinguish event, branch and path predicates from a job failure. Inspect the repository's actual filters and run SHA.
+- [GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits): the service restricts business, commerce and transaction-oriented hosting. Ask the owner to review the whole site's purpose before extending commercial workflows. Off-site checkout alone is not an assurance of suitability.
+- [Search visibility controls](https://developers.google.com/search/docs/crawling-indexing/control-what-you-share): private material requires access control. Sitemap removal and indexing directives cannot authorize a visitor.
+- [Rendering](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) and [canonical signals](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls): make page identity available in initial HTML. Canonical hints do not guarantee selection.
+- [Language alternates](https://developers.google.com/search/docs/specialty/international/localized-versions): separately addressable translations need complete reciprocal alternate sets including self. A single browser-localized URL is not several crawlable documents.
+- [Open Graph](https://ogp.me/): title, type, URL and image define the object; describe the image with alt, MIME type and dimensions. This protocol does not guarantee any chat client's cache or display.
+- [WCAG 2.2](https://www.w3.org/TR/WCAG22/) and [table headers](https://www.w3.org/WAI/tutorials/tables/one-header/): test reflow, focus obstruction and target size with applicable exceptions. Give data cells programmatic header relationships. Manual tests remain necessary.
+- [Directionality](https://www.w3.org/International/questions/qa-html-dir), [Intl parts](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/formatToParts) and [date parsing](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse): document direction, number parts and time zones are different decisions. Parsing a date-only ISO string implies UTC; local rendering can show the preceding day.
+- [Responsive pictures](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture), [LCP](https://web.dev/articles/optimize-lcp) and [Web Vitals](https://web.dev/articles/vitals): inspect actual source selection and avoid delaying the main visual. Use real-user percentiles separately from lab results.
+
+Policy and platform claims require a fresh check at decision time. None of these references establishes live conformance, payment reconciliation or actual search indexing.
+
+Additional checks: [Pages deployment permissions](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) distinguish publish and identity permissions from merely reading a repository. [Breadcrumb guidance](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb) favors meaningful navigation paths, not blind decomposition of a URL.

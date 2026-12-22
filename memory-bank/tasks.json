@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "project": "zyne-store-pages",
+  "updated_at": "2026-12-22",
+  "source_revision": "4b5b4c22dd4c853f61c4dc8aec4f6c1860d24141",
+  "tasks": [
+    {
+      "id": "ZP-01",
+      "state": "done",
+      "owner": "coordinator",
+      "task": "Survey public sitemap and map sources with three independent reviewers",
+      "evidence": "raw/2026-12-22-route-survey.md"
+    },
+    {
+      "id": "ZP-02",
+      "state": "done",
+      "owner": "coordinator",
+      "task": "Provide consultation workflow, examples, handover and source catalog",
+      "evidence": "deliverables/consultation-kit.md"
+    },
+    {
+      "id": "ZP-03",
+      "state": "waiting",
+      "owner": "research coordinator",
+      "task": "Run both Gemini briefs through approved Brave access and corroborate",
+      "evidence": "deliverables/research-briefs.md"
+    },
+    {
+      "id": "ZP-04",
+      "state": "pending",
+      "owner": "coordinator",
+      "task": "Reconcile, verify publication and assess promotion only after ZP-03",
+      "evidence": "zyne-store-pages-architecture-prd.md"
+    }
+  ],
+  "production_authorized": false
+}
